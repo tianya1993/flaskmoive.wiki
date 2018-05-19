@@ -1,0 +1,2 @@
+1、基于Python3.6、Flask0.12、Redis、AdminLTE、Bootstrap、jquery、HTML5等技术实现的一个微电影网站。
+
